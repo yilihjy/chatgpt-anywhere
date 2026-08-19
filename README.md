@@ -1,3 +1,5 @@
+
+
 # chatGPT-Anywhere
 
 基于 [api2d-js](https://github.com/easychen/api2d-js) 和 [vue3-beautiful-chat](https://github.com/Sitronik/vue3-beautiful-chat) 制作的chatGPT网页聊天工具。可以用于快速部署一个专属自己的chatGPT聊天页面。
@@ -53,6 +55,11 @@ pnpm dev
 ### 构建
 ```bash
 pnpm build
+```
+
+### 预览
+```bash
+pnpm preview
 ```
 
 
